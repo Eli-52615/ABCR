@@ -2,7 +2,7 @@
 
 **经引导的人格，能否可靠地、可以归因地提升智能体的能力？**
 
-> **状态：研究进行中。** 实验控制面已经在真实 7B 模型批次上端到端通过验收门；**确认性实验（H1 / H2 / S1 / T1）还没有开始。** 本仓库里所有数字都是 `exploratory`（探索性）或 `rig-validation`（装置验证）性质，`citable=false`，不构成研究结论。
+> **状态：研究进行中。** 实验控制面已经在真实 7B 模型批次上端到端通过验收门；**确认性实验（H1 / H2 / S1 / T1）正在进行中，结果待同步。** 本仓库里所有数字都是 `exploratory`（探索性）或 `rig-validation`（装置验证）性质，`citable=false`，不构成研究结论。
 >
 > 姊妹项目：[AILH](https://github.com/Eli-52615/AILH)，从 harness 侧研究智能体价值框架怎样塑造长期自主行为。
 
@@ -17,7 +17,7 @@ ABCR 研究的正是这个问题。我们把文本人格当作对人格敏感的
 <details>
 <summary>English abstract</summary>
 
-Persona prompting is known to change the behaviour and task performance of LLM agents, but most evidence stays at the text level and cannot separate the effect of the *persona* from longer prompts, more elaboration, or the model's own competence. ABCR asks whether guided personality can **reliably and attributably** improve agent capability. Using text personas as a persona-sensitive testbed and dose scale, we extract named persona directions from the residual stream (difference-of-means) and test causality three ways: **H1** — whether text-persona effects follow a continuous law of *persona strategy features × task demands*; **H2** — whether they are partially mediated by nameable internal directions (projection ablation); **S1** — whether clamped, text-free injection alone produces direction-consistent, dose-dependent behaviour change. Every intervention is force-paired with controls (neutral equal-token text, same-length instructions, equal-norm random-direction injection/ablation). **T1** then runs a multi-turn trajectory trial inside a frozen [AILH](https://github.com/Eli-52615/AILH) harness with sham-controlled dynamic triggering. To make such claims auditable, ABCR includes a ledger-first, fail-closed experiment control plane (human-signed approvals, hash-chained execution logs, out-of-repo independent rescoring). The control plane has passed an end-to-end gate on a real Qwen2.5-7B batch (rig validation); **confirmatory experiments have not started yet.** Documentation is primarily in Chinese.
+Persona prompting is known to change the behaviour and task performance of LLM agents, but most evidence stays at the text level and cannot separate the effect of the *persona* from longer prompts, more elaboration, or the model's own competence. ABCR asks whether guided personality can **reliably and attributably** improve agent capability. Using text personas as a persona-sensitive testbed and dose scale, we extract named persona directions from the residual stream (difference-of-means) and test causality three ways: **H1** — whether text-persona effects follow a continuous law of *persona strategy features × task demands*; **H2** — whether they are partially mediated by nameable internal directions (projection ablation); **S1** — whether clamped, text-free injection alone produces direction-consistent, dose-dependent behaviour change. Every intervention is force-paired with controls (neutral equal-token text, same-length instructions, equal-norm random-direction injection/ablation). **T1** then runs a multi-turn trajectory trial inside a frozen [AILH](https://github.com/Eli-52615/AILH) harness with sham-controlled dynamic triggering. To make such claims auditable, ABCR includes a ledger-first, fail-closed experiment control plane (human-signed approvals, hash-chained execution logs, out-of-repo independent rescoring). The control plane has passed an end-to-end gate on a real Qwen2.5-7B batch (rig validation); **confirmatory experiments are in progress; results to be synced.** Documentation is primarily in Chinese.
 </details>
 
 ## 一、研究目标
@@ -71,7 +71,7 @@ Persona prompting is known to change the behaviour and task performance of LLM a
 | 2026-07-16 | **R2 硬门**：真 7B golden10 批（`B-20260716T070201Z-0001`），A 审计 1–5 项 PASS，C 在仓库外独立复算一致率 1.0 / 1.0 | rig-validation |
 | 2026-07-19 ~ 26 | 人格探索控制面接入真实运行；九轮对抗审查（所有阻断级 P0 都只在真实环境里暴露出来） | 工程 |
 | 2026-07-26 ~ 27 | 最小快道实验闭环（分支 [`fastlane-minloop`](../../tree/fastlane-minloop)，还没并入 main） | 进行中 |
-| 下一步 | 探索期（3 臂文本人格）→ W3 预注册冻结 → 确认期 | 未开始 |
+| 下一步 | 探索期（3 臂文本人格）→ W3 预注册冻结 → 确认期 | 进行中，待同步 |
 
 `main` 分支只在通过回归门时前进；最新的进行中工作在 `fastlane-minloop`。
 
